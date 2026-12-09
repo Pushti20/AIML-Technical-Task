@@ -1,0 +1,71 @@
+{
+  "dataset": {
+    "samples": 1797,
+    "features": 64,
+    "image_shape": [
+      8,
+      8
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "pixel_min": 0,
+    "pixel_max": 16
+  },
+  "split": {
+    "train_samples": 1437,
+    "test_samples": 360,
+    "test_size": 0.2,
+    "stratified": true,
+    "random_state": 42
+  },
+  "cv": {
+    "folds": 5,
+    "shuffle": true,
+    "random_state": 42
+  },
+  "selected_model": "KNN",
+  "test_metrics": {
+    "accuracy": 0.9638888888888889,
+    "macro_precision": 0.9645896987673304,
+    "macro_recall": 0.9637215787215787,
+    "macro_f1": 0.9634399725952825
+  },
+  "top_confusions": [
+    {
+      "actual": 8,
+      "predicted": 1,
+      "count": 3
+    },
+    {
+      "actual": 4,
+      "predicted": 7,
+      "count": 2
+    },
+    {
+      "actual": 9,
+      "predicted": 6,
+      "count": 1
+    },
+    {
+      "actual": 9,
+      "predicted": 8,
+      "count": 1
+    },
+    {
+      "actual": 8,
+      "predicted": 2,
+      "count": 1
+    }
+  ],
+  "misclassified_test_images": 13
+}
